@@ -1,0 +1,6 @@
+#include <stdio.h>
+int main ()
+{
+    printf("Mon premier projet sur Github !\n");
+    return 0;
+}
